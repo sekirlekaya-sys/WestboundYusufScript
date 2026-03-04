@@ -1,4 +1,4 @@
--- [[ KAVO UI - MASTER OVERLORD V14 | ULTIMATE ESP ]] --
+-- [[ YUSUF WESTBOUND OP SCRİPT | SUPPORT XENO OR IDK ]] --
 local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua"))()
 local Window = Library.CreateLib("🌵 Westbound Yusuf OP Script | ULTIMATE", "GrapeTheme")
 
